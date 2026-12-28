@@ -33,7 +33,7 @@ jobs:
             paths: ingest pipelines .dockerignore .github/workflows/images.yml
           - image: dbt
             paths: dbt .dockerignore .github/workflows/images.yml
-    uses: amcaughan-personal/shared-workflows/.github/workflows/push-image.yml@7402198aea80e50e7b2a6d9222fdbe1cc7c2bdb8 # v2.11.0
+    uses: amcaughan-personal/shared-workflows/.github/workflows/push-image.yml@76cad2fdbbac6f4e59c60c0be859dbce64309378 # v2.12.3
     with:
       image: ${{ matrix.image }}
       paths: ${{ matrix.paths }}

@@ -4,14 +4,14 @@ version = "0.1.0"
 description = "Pulls one window of a pipeline's feed from the data-simulator API into the lake's raw/ prefix."
 requires-python = ">=3.14"
 dependencies = [
-    "boto3>=1.40",
-    "pyyaml>=6.0",
+    "boto3>=1.45.5",
+    "pyyaml>=6.0.5",
 ]
 
 [dependency-groups]
 dev = [
     "pytest>=8.3",
-    "ruff>=0.11",
+    "ruff>=0.17.8",
 ]
 
 [build-system]
